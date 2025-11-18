@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+</head>
+<body>
+  <h1>Calculatrice</h1>
+  <h2>Opérations : Somme, Soustraction, Multiplication, Division</h2>
+  <button style="
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    background-color: #007BFF;"
+    onclick="
+      Calculator(a, b);
+    "
+  > Démarrer</button>
+  <script>
+    function sum(a, b){
+      return a + b;
+    }
+    function subtract(a, b){
+      return a - b;
+    }
+    function multiply(a, b){
+      return a * b;
+    }
+    function divide(a, b){
+      if(b === 0){
+        return 'Erreur : Division par zéro';
+      }
+      return a / b;
+    }
+    var a=0;
+    var b=0;
+    
+    function Calculator(a, b){
+      a = Number(prompt('Saisissez le premier nombre :'));
+      b = Number(prompt('Saisissez le deuxième nombre :')); 
+      document.write('Ouvrir la console pour voir les résultats des opérations.<br>');
+      console.log('Sum: ' + sum(a, b));
+      console.log('Subtract: ' + subtract(a, b));
+      console.log('Multiply: ' + multiply(a, b));
+      console.log('Divide: ' + divide(a, b));
+    }
+    
+  </script>
+</body>
+</html>
